@@ -1,0 +1,44 @@
+# Node
+node_modules/
+dist/
+build/
+.vite/
+.next/
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Android SDK
+android-sdk/
+
+# Android build
+.gradle/
+**/build/
+local.properties
+*.iml
+.idea/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# VS Code
+.vscode/
+
+# APK / AAB
+*.apk
+*.aab
+
+# ZIP files
+*.zip
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

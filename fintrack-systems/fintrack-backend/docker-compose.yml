@@ -1,0 +1,21 @@
+services:
+  web:
+    build: .
+    container_name: fintrack-web
+    restart: always
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+    ports:
+      - "8000:8000"
+    environment:
+      - DATABASE_URL=sqlite:///./data/fintrack.db
+      - SECRET_KEY=super-secret-key-change-in-production-environments-please
+      - PROJECT_NAME=FinTrack Backend
+      - API_V1_STR=/api/v1
+    volumes:
+      - .:/app
+      - sqlite_data:/app/data
+      - uploads_data:/app/uploads
+
+volumes:
+  sqlite_data:
+  uploads_data:

@@ -1,0 +1,6 @@
+{
+  "name": "Finance Collection Agent",
+  "description": "Field finance collection agent portal for managing daily assignments, attendance, collections, location tracking, and task completion verification.",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

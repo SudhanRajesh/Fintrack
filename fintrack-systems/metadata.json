@@ -1,0 +1,7 @@
+{
+  "name": "FinTrack Systems",
+  "description": "Enterprise Fleet Management, Live Tracking, Task Recovery, and Operational Analytics Portal",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
